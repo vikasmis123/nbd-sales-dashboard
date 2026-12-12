@@ -27,7 +27,7 @@
   if ('serviceWorker' in navigator) { navigator.serviceWorker.register('sw.js').catch(function(){}); }
   // Inside the installed app (start_url has ?app=1) go straight to the dashboard
   if (/[?&]app=1/.test(location.search)) {
-    setTimeout(function(){ location.replace(document.getElementById('go').href); }, 400);
+    location.replace(document.getElementById('go').href);
   } else {
     document.getElementById('msg').textContent = 'Sign in with your @sarlamills.in account.';
   }
